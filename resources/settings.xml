@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+  <section id="context.addtolib">
+    <category id="general" label="30950">
+      <group id="1" label="">
+        <setting id="bgupd" help="31000" type="boolean" label="30406">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="callurl" help="31001" type="boolean" label="30410">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="detvidext" help="31002" type="boolean" label="30419">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="lnktimeout" help="31003" type="integer" label="30409">
+          <level>0</level>
+          <default>20</default>
+          <constraints>
+            <minimum>1</minimum>
+            <step>1</step>
+            <maximum>60</maximum>
+          </constraints>
+          <control type="slider" format="integer">
+            <popup>false</popup>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="actupdvl" help="31004" type="action" label="30423">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=30009)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+        <setting id="actclnvl" help="31005" type="action" label="30424">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=30027)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+    </category>
+    <category id="appearance" label="30951">
+      <group id="1" label="">
+        <setting id="useskins" help="31006" type="boolean" label="30449">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="dimbckg" help="31007" type="boolean" label="30450" parent="useskins">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="visible" setting="useskins">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="skin" help="31008" type="string" label="30451">
+          <level>0</level>
+          <default>Default</default>
+          <visible>false</visible>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30451</heading>
+          </control>
+        </setting>
+        <setting id="actskin" help="31009" type="action" label="30452">
+          <level>0</level>
+          <dependencies>
+            <dependency type="visible" setting="useskins">true</dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10210)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="colorize" help="31010" type="boolean" label="30401">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="mnucolor" help="31011" type="string" label="30453">
+          <level>0</level>
+          <default>darkorange</default>
+          <visible>false</visible>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30453</heading>
+          </control>
+        </setting>
+        <setting id="actcolor" help="31012" type="action" label="30435">
+          <level>0</level>
+          <dependencies>
+            <dependency type="visible" setting="colorize">true</dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10203)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <setting id="addupd" help="31013" type="boolean" label="30403">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="mnuitmnum" help="31014" type="integer" label="30407">
+          <level>0</level>
+          <default>8</default>
+          <constraints>
+            <minimum>5</minimum>
+            <maximum>18</maximum>
+            <step>1</step>
+          </constraints>
+          <control type="spinner" format="integer">
+            <heading>30407</heading>
+          </control>
+        </setting>
+        <setting id="setpage" help="31015" type="integer" label="30408">
+          <level>0</level>
+          <default>1</default>
+          <constraints>
+            <minimum>1</minimum>
+            <maximum>2</maximum>
+            <step>1</step>
+          </constraints>
+          <control type="spinner" format="integer">
+            <heading>30408</heading>
+          </control>
+        </setting>
+      </group>
+    </category>
+    <category id="library" label="30953">
+      <group id="1" label="">
+        <setting id="libpath" help="31016" type="path" label="30420">
+          <level>0</level>
+          <default>Default</default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="button" format="path">
+            <heading>30420</heading>
+          </control>
+        </setting>
+        <setting id="actreslibp" help="31017" type="action" label="30422">
+          <level>0</level>
+          <dependencies>
+            <dependency type="visible" operator="!is" setting="libpath">Default</dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10200)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="fldrmov" help="31018" type="string" label="30404">
+          <level>0</level>
+          <default>Movies</default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30404</heading>
+          </control>
+        </setting>
+        <setting id="fldrtvs" help="31019" type="string" label="30405">
+          <level>0</level>
+          <default>TV Shows</default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30405</heading>
+          </control>
+        </setting>
+        <!-- actchnnow is a historical duplicate of actrenamer
+             (both run action=10204 = TAG_ACT_RENAMER). Kept for profile
+             compatibility - do NOT remove, do NOT change its action. -->
+        <setting id="actchnnow" help="31020" type="action" label="30434">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10204)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <!-- type="action" settings must NEVER be written via
+             setSetting() - Kodi rejects it (the value is a RunScript
+             command, not a user string). EXCEPTION: act_chcolor/act_reskin
+             mirror-write actcolor/actskin alongside the readable
+             mnucolor/skin twins - those two writes are ignored by Kodi,
+             the readable twins carry the feature. Do not add new ones. -->
+        <setting id="actrenamer" help="31021" type="action" label="30436">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10204)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+    </category>
+    <category id="playback" label="30952">
+      <group id="1" label="">
+        <setting id="playbcont" help="31022" type="boolean" label="30411">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="pbmethod" help="31023" type="string" label="30425">
+          <level>0</level>
+          <default>Predefined</default>
+          <constraints>
+            <options>
+              <option label="30972">Predefined</option>
+              <option label="30973">Classic only</option>
+              <option label="30974">Alternate only (CORE dependent)</option>
+            </options>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="list" format="string">
+            <heading>30425</heading>
+          </control>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <setting id="usenowplay" help="31024" type="boolean" label="30458">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="nowplaytime" help="31025" type="integer" label="30459" parent="usenowplay">
+          <level>0</level>
+          <default>10</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+            <dependency type="visible" setting="usenowplay">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30459</heading>
+          </control>
+        </setting>
+      </group>
+      <group id="4" label="">
+        <setting id="dedlptime" help="31026" type="integer" label="30457">
+          <level>0</level>
+          <default>360</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30457</heading>
+          </control>
+        </setting>
+        <setting id="posupd" help="31027" type="integer" label="30412">
+          <level>0</level>
+          <default>10</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30412</heading>
+          </control>
+        </setting>
+        <setting id="possleep" help="31028" type="integer" label="30413">
+          <level>0</level>
+          <default>60</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30413</heading>
+          </control>
+        </setting>
+        <setting id="waitbseek" help="31029" type="integer" label="30418">
+          <level>0</level>
+          <default>3</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30418</heading>
+          </control>
+        </setting>
+        <setting id="autores" help="31030" type="boolean" label="30415">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="resdlg" help="31031" type="boolean" label="30416">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable">
+              <and>
+                <condition setting="playbcont">true</condition>
+                <condition setting="autores" operator="!is">true</condition>
+              </and>
+            </dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="5" label="">
+        <setting id="wchf" help="31032" type="boolean" label="30417">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="wperc" help="31033" type="integer" label="30414" parent="wchf">
+          <level>0</level>
+          <default>92</default>
+          <dependencies>
+            <dependency type="enable" setting="playbcont">true</dependency>
+            <dependency type="visible" setting="wchf">true</dependency>
+          </dependencies>
+          <constraints>
+            <minimum>1</minimum>
+            <step>1</step>
+            <maximum>100</maximum>
+          </constraints>
+          <control type="slider" format="integer">
+            <popup>false</popup>
+          </control>
+        </setting>
+      </group>
+      <group id="6" label="">
+      </group>
+    </category>
+    <category id="updates" label="30954">
+      <group id="1" label="">
+        <setting id="silentupd" help="31037" type="boolean" label="30426">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="autoupdsrc" help="31038" type="boolean" label="30427" parent="silentupd">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="autoupdall" help="31039" type="boolean" label="30428" parent="silentupd">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <setting id="startupshad" help="31040" type="boolean" label="30433">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="allowshadow" help="31041" type="boolean" label="30431">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="autime" help="31042" type="integer" label="30432" parent="allowshadow">
+          <level>0</level>
+          <default>180</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+            <dependency type="visible" setting="allowshadow">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30432</heading>
+          </control>
+        </setting>
+        <setting id="norepauto" help="31043" type="boolean" label="30429" parent="allowshadow">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+            <dependency type="visible">
+              <or>
+                <condition setting="allowshadow">true</condition>
+                <condition setting="startupshad">true</condition>
+              </or>
+            </dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="noreprawauto" help="31044" type="boolean" label="30437" parent="allowshadow">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+            <dependency type="visible">
+              <or>
+                <condition setting="allowshadow">true</condition>
+                <condition setting="startupshad">true</condition>
+              </or>
+            </dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="hideaupd" help="31045" type="boolean" label="30430" parent="allowshadow">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="silentupd">true</dependency>
+            <dependency type="visible">
+              <or>
+                <condition setting="allowshadow">true</condition>
+                <condition setting="startupshad">true</condition>
+              </or>
+            </dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+      </group>
+    </category>
+    <category id="backup" label="30955">
+      <group id="1" label="">
+        <setting id="actbackup" help="31046" type="action" label="30438">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10205)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+        <setting id="actrestlib" help="31047" type="action" label="30446">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10207)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+        <!-- A restore brings the files back; the watch marks live in Kodi's
+             database and are written from the document the archive carries
+             by this action, once the library is scanned. -->
+        <setting id="actwmark" help="31084" type="action" label="30984">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10217)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="fastbckp" help="31048" type="boolean" label="30460">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="saveonrest" help="31049" type="boolean" label="30461">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="bkuppath" help="31050" type="path" label="30439">
+          <level>0</level>
+          <default>Default</default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="button" format="path">
+            <heading>30439</heading>
+          </control>
+        </setting>
+        <setting id="actresbup" help="31051" type="action" label="30447">
+          <level>0</level>
+          <dependencies>
+            <dependency type="visible" operator="!is" setting="bkuppath">Default</dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10208)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <setting id="bkupremold" help="31052" type="boolean" label="30440">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="bkupnum" help="31053" type="integer" label="30441" parent="bkupremold">
+          <level>0</level>
+          <default>3</default>
+          <dependencies>
+            <dependency type="visible" setting="bkupremold">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30441</heading>
+          </control>
+        </setting>
+        <setting id="actremallbu" help="31054" type="action" label="30445">
+          <level>0</level>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10206)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="4" label="">
+        <setting id="bkupstartup" help="31055" type="boolean" label="30443">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="bkupauto" help="31056" type="boolean" label="30442">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="bkuptime" help="31057" type="integer" label="30444" parent="bkupauto">
+          <level>0</level>
+          <default>360</default>
+          <dependencies>
+            <dependency type="visible" setting="bkupauto">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30444</heading>
+          </control>
+        </setting>
+        <setting id="hidebckprgs" help="31058" type="boolean" label="30448" parent="bkupauto">
+          <level>0</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="visible">
+              <or>
+                <condition setting="bkupstartup">true</condition>
+                <condition setting="bkupauto">true</condition>
+              </or>
+            </dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+      </group>
+    </category>
+    <category id="dropbox" label="30956">
+      <!-- Sync provider selector: Google Drive (default) or Dropbox.
+           Each transport keeps its own token file and auth dialog. -->
+      <visible>true</visible>
+      <group id="1" label="">
+        <setting id="syncprovider" help="31059" type="integer" label="30962">
+          <level>0</level>
+          <default>0</default>
+          <constraints>
+            <options>
+              <option label="30964">1</option>
+              <option label="30963">0</option>
+            </options>
+          </constraints>
+          <control type="spinner" format="string"/>
+        </setting>
+        <setting id="acsstkn" help="31060" type="boolean" label="30960">
+          <level>0</level>
+          <default>false</default>
+          <visible>false</visible>
+          <control type="toggle"/>
+        </setting>
+        <setting id="DBXAPPKEY" help="31061" type="string" label="30958">
+          <level>0</level>
+          <default/>
+          <visible>false</visible>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30958</heading>
+          </control>
+        </setting>
+        <setting id="GDCLIENTID" help="31062" type="string" label="30965">
+          <level>0</level>
+          <default/>
+          <visible>false</visible>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30965</heading>
+          </control>
+        </setting>
+        <setting id="GDCLIENTSECRET" help="31063" type="string" label="30966">
+          <level>0</level>
+          <default/>
+          <visible>false</visible>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30966</heading>
+          </control>
+        </setting>
+        <setting id="relayhost" help="31064" type="string" label="30967">
+          <level>0</level>
+          <default/>
+          <visible>false</visible>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30967</heading>
+          </control>
+        </setting>
+        <setting id="actdbxconnect" help="31065" type="action" label="30462">
+          <level>0</level>
+          <dependencies>
+            <dependency type="visible" setting="acsstkn">false</dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10211)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+        <setting id="actdbxdisconn" help="31066" type="action" label="30463">
+          <level>0</level>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10212)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="usesync" help="31067" type="boolean" label="30464">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="strtupsync" help="31068" type="boolean" label="30465">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="autosync" help="31069" type="boolean" label="30466">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="autosynctime" help="31070" type="integer" label="30467" parent="autosync">
+          <level>0</level>
+          <default>10</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="autosync">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30467</heading>
+          </control>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <setting id="usews" help="31071" type="boolean" label="30470">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+        <setting id="autows" help="31073" type="boolean" label="30472">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="4" label="">
+        <setting id="sylimittime" help="31075" type="integer" label="30468">
+          <level>0</level>
+          <default>5</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30468</heading>
+          </control>
+        </setting>
+        <setting id="sylimitcount" help="31076" type="integer" label="30469">
+          <level>0</level>
+          <default>3</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <control type="edit" format="integer">
+            <heading>30469</heading>
+          </control>
+        </setting>
+        <setting id="jsival" help="31077" type="integer" label="30474">
+          <level>0</level>
+          <default>5</default>
+          <dependencies>
+            <dependency type="enable" setting="acsstkn">true</dependency>
+            <dependency type="visible" setting="acsstkn">true</dependency>
+          </dependencies>
+          <constraints>
+            <minimum>1</minimum>
+            <step>1</step>
+            <maximum>10</maximum>
+          </constraints>
+          <control type="slider" format="integer">
+            <popup>false</popup>
+          </control>
+        </setting>
+      </group>
+    </category>
+    <category id="service" label="30957">
+      <group id="1" label="">
+        <setting id="srvstatusv" help="31078" type="boolean" label="30961">
+          <level>0</level>
+          <default>false</default>
+          <visible>false</visible>
+          <control type="toggle"/>
+        </setting>
+        <!-- srvstatus is a free-text string: srv.py stores the LOCALIZED
+             status here (TAG_SET_RUN/STOP, pinned by test_srv), so it must
+             NOT carry an options list - constrained values outside the
+             list are silently rejected by setSetting and the row stays
+             blank until the service writes a localized status. The service
+             rewrites it on every tick, manual edits are harmless. -->
+        <setting id="srvstatus" help="31079" type="string" label="30478">
+          <level>0</level>
+          <default></default>
+          <dependencies>
+            <dependency type="enable" setting="srvstatusv">true</dependency>
+          </dependencies>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30478</heading>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="">
+        <setting id="usesrv" help="31080" type="boolean" label="30481">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="uselfm" help="31081" type="boolean" label="30475">
+          <level>0</level>
+          <default>false</default>
+          <dependencies>
+            <dependency type="visible" setting="usesrv">true</dependency>
+          </dependencies>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="3" label="">
+        <setting id="actstopsrv" help="31082" type="action" label="30476">
+          <level>0</level>
+          <dependencies>
+            <dependency type="enable" setting="usesrv">true</dependency>
+            <dependency type="visible">
+              <and>
+                <condition setting="srvstatusv">true</condition>
+                <condition setting="srvstatus" operator="!is">Error status</condition>
+              </and>
+            </dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10215)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+        <setting id="actstartsrv" help="31083" type="action" label="30477">
+          <level>0</level>
+          <dependencies>
+            <dependency type="enable" setting="usesrv">true</dependency>
+            <dependency type="visible">
+              <or>
+                <condition setting="srvstatusv" operator="!is">true</condition>
+                <condition setting="srvstatus">Error status</condition>
+              </or>
+            </dependency>
+          </dependencies>
+          <data>RunScript(special://home/addons/context.addtolib/context.py, action=10216)</data>
+          <control type="button" format="action">
+            <close>true</close>
+          </control>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

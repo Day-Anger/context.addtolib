@@ -1,0 +1,51 @@
+# Release artifacts
+Target/
+
+# IDE / caches
+.idea/
+__pycache__/
+.mypy_cache/
+*.pyc
+
+# Runtime state debris (Kodi profile files, must never be committed
+# or packed into the addon zip - see build_exclusions.json)
+/_errors_
+/bckupex
+/corruption
+/dropbox_access_token
+/fset
+/gdrive_access_token
+/laactt
+/li_dump
+/libimg
+/libimg.sync
+/libimg.tmp
+/linktable
+/lock_started
+/lock_started.owner
+/merge.base
+/nocln
+/nos
+/pttable
+/stopsrv
+/sync.format
+/synclock
+/tvs.eraw
+/tvs.pack
+/tvsupd
+/updnow
+/uid
+/vdbsync
+/vdbsync.tmp
+/watchsync
+/watchsync.tmp
+/LIB/
+/TMP/
+/TMPA/
+/SYNC_TMP/
+
+# Internal process documents: kept on the working machine, not published
+/PLAN.md
+/PROMPT_AGENT.md
+/AUDIT_REGISTRY.md
+/AGENTS.md

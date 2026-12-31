@@ -1,0 +1,1833 @@
+# Kodi Media Center language file
+# Addon Name: Add to Lib
+# Addon id: context.addtolib
+# Addon Provider: Day-Anger
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: https://forum.kodi.tv/\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: Team-Kodi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#29999"
+msgid "ADD to [COLOR darkorange]Lib[/COLOR]"
+msgstr ""
+
+msgctxt "#30000"
+msgid "EN"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Add item to library as [COLOR ##COLOR##]Movie[/COLOR]"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Add items to library as [COLOR ##COLOR##]TV Show season[/COLOR]"
+msgstr ""
+
+msgctxt "#30003"
+msgid "[COLOR ##COLOR##]Update[/COLOR] TV Show episodes"
+msgstr ""
+
+msgctxt "#30004"
+msgid "[COLOR ##COLOR##]Open[/COLOR] source"
+msgstr ""
+
+msgctxt "#30005"
+msgid "[COLOR ##COLOR##]Rescann[/COLOR] current source"
+msgstr ""
+
+msgctxt "#30006"
+msgid "[COLOR ##COLOR##]Remove[/COLOR] source"
+msgstr ""
+
+msgctxt "#30007"
+msgid "[COLOR ##COLOR##]Restore[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30008"
+msgid "[COLOR ##COLOR##]Delete[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30009"
+msgid "[COLOR ##COLOR##]Update[/COLOR] video library"
+msgstr ""
+
+msgctxt "#30010"
+msgid "[COLOR ##COLOR##]Check[/COLOR] for new episodes"
+msgstr ""
+
+msgctxt "#30011"
+msgid "[COLOR ##COLOR##]Merge[/COLOR] TV Shows"
+msgstr ""
+
+msgctxt "#30012"
+msgid "[COLOR ##COLOR##]Rename[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30013"
+msgid "[COLOR ##COLOR##]Rename[/COLOR] source"
+msgstr ""
+
+msgctxt "#30014"
+msgid "[COLOR ##COLOR##]Update[/COLOR] managment"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Add to [COLOR ##COLOR##]existing[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30016"
+msgid "Add as [COLOR ##COLOR##]new[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30017"
+msgid "[COLOR ##COLOR##](upd)[/COLOR] "
+msgstr ""
+
+msgctxt "#30018"
+msgid "[COLOR ##COLOR##]Show all[/COLOR] existing TV Shows"
+msgstr ""
+
+msgctxt "#30019"
+msgid "[COLOR ##COLOR##]Sources[/COLOR] managment"
+msgstr ""
+
+msgctxt "#30020"
+msgid "[COLOR ##COLOR##]TV Shows[/COLOR] managment"
+msgstr ""
+
+msgctxt "#30021"
+msgid "[ [COLOR ##COLOR##]"
+msgstr ""
+
+msgctxt "#30022"
+msgid "[/COLOR] ]"
+msgstr ""
+
+msgctxt "#30023"
+msgid "< [COLOR ##COLOR##]New[/COLOR] >"
+msgstr ""
+
+msgctxt "#30024"
+msgid "[COLOR ##COLOR##]Add[/COLOR] seasons source"
+msgstr ""
+
+msgctxt "#30025"
+msgid "[COLOR ##COLOR##]Seasons:[/COLOR] "
+msgstr ""
+
+msgctxt "#30026"
+msgid "[COLOR ##COLOR##]Update[/COLOR] seasons source"
+msgstr ""
+
+msgctxt "#30027"
+msgid "[COLOR ##COLOR##]Clean[/COLOR] video library"
+msgstr ""
+
+msgctxt "#30029"
+msgid "[COLOR ##COLOR##]Re-index[/COLOR] TV Shows"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Add with [COLOR ##COLOR##]default[/COLOR] name"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Enter [COLOR ##COLOR##]new[/COLOR] name"
+msgstr ""
+
+msgctxt "#30032"
+msgid "[COLOR ##COLOR##]TVS name:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30033"
+msgid "[COLOR ##COLOR##]Numbering type:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30035"
+msgid "Default"
+msgstr ""
+
+msgctxt "#30036"
+msgid "Sequentially"
+msgstr ""
+
+msgctxt "#30037"
+msgid "Default"
+msgstr ""
+
+msgctxt "#30038"
+msgid "Start add[COLOR ##COLOR##] >[/COLOR]"
+msgstr ""
+
+msgctxt "#30039"
+msgid "[COLOR ##COLOR##]Add to TV Show:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30040"
+msgid "[COLOR ##COLOR##]Episodes names:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30041"
+msgid "Default"
+msgstr ""
+
+msgctxt "#30042"
+msgid "Use TV Show name"
+msgstr ""
+
+msgctxt "#30043"
+msgid "[COLOR ##COLOR##]Season:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30044"
+msgid "Resume from  [COLOR ##COLOR##]%s[/COLOR]%s[COLOR ##COLOR##]%s[/COLOR]%s[COLOR ##COLOR##]%s[/COLOR]"
+msgstr ""
+
+msgctxt "#30045"
+msgid "Start from [COLOR ##COLOR##]beginning[/COLOR]"
+msgstr ""
+
+msgctxt "#30046"
+msgid "[COLOR ##COLOR##]Advanced[/COLOR] adding"
+msgstr ""
+
+msgctxt "#30047"
+msgid "[COLOR ##COLOR##]Global[/COLOR] check for updates"
+msgstr ""
+
+msgctxt "#30048"
+msgid "[COLOR ##COLOR##]Restore all[/COLOR] TV Shows"
+msgstr ""
+
+msgctxt "#30049"
+msgid "[COLOR ##COLOR##](+)[/COLOR] "
+msgstr ""
+
+msgctxt "#30050"
+msgid "[COLOR ##COLOR##]Forced[/COLOR] add"
+msgstr ""
+
+msgctxt "#30051"
+msgid "[COLOR ##COLOR##]Episodes[/COLOR] browsing"
+msgstr ""
+
+msgctxt "#30052"
+msgid "[COLOR ##COLOR##]Continue[/COLOR] last update"
+msgstr ""
+
+msgctxt "#30053"
+msgid "[COLOR ##COLOR##]Rescann[/COLOR] sources"
+msgstr ""
+
+msgctxt "#30054"
+msgid "[COLOR ##COLOR##]Global[/COLOR] rescann"
+msgstr ""
+
+msgctxt "#30055"
+msgid "Yes"
+msgstr ""
+
+msgctxt "#30056"
+msgid "No"
+msgstr ""
+
+msgctxt "#30057"
+msgid "[COLOR ##COLOR##]Continue playback[/COLOR]"
+msgstr ""
+
+msgctxt "#30058"
+msgid "[COLOR ##COLOR##]Items sort order:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30059"
+msgid "From the top down"
+msgstr ""
+
+msgctxt "#30060"
+msgid "From the bottom up"
+msgstr ""
+
+msgctxt "#30061"
+msgid "[COLOR ##COLOR##]Edit list of episodes[/COLOR]"
+msgstr ""
+
+msgctxt "#30062"
+msgid "[COLOR ##COLOR##]Numbering correction[/COLOR]"
+msgstr ""
+
+msgctxt "#30063"
+msgid "[COLOR ##COLOR##]Playback[/COLOR] types"
+msgstr ""
+
+msgctxt "#30064"
+msgid "[COLOR ##COLOR##]Synchronization[/COLOR]"
+msgstr ""
+
+msgctxt "#30065"
+msgid "[COLOR red]Remove[/COLOR] movie"
+msgstr ""
+
+msgctxt "#30066"
+msgid "[COLOR red]Remove[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30067"
+msgid "[COLOR ##COLOR##]Select / Reset all[/COLOR]"
+msgstr ""
+
+msgctxt "#30068"
+msgid "Add items as part of [COLOR ##COLOR##]multiple seasons source[/COLOR]"
+msgstr ""
+
+msgctxt "#30069"
+msgid "[COLOR ##COLOR##]Folder mode:[/COLOR]  "
+msgstr ""
+
+msgctxt "#30071"
+msgid "Do you want to [COLOR ##COLOR##]rescann[/COLOR] %s source?"
+msgstr ""
+
+msgctxt "#30072"
+msgid "Do you want to [COLOR ##COLOR##]remove[/COLOR] %s source?"
+msgstr ""
+
+msgctxt "#30073"
+msgid "Do you want to [COLOR ##COLOR##]restore[/COLOR] TV Show?"
+msgstr ""
+
+msgctxt "#30074"
+msgid "Do you want to [COLOR ##COLOR##]delete[/COLOR] TV Show?"
+msgstr ""
+
+msgctxt "#30075"
+msgid "Do you want to [COLOR ##COLOR##]rename[/COLOR] TV Show?"
+msgstr ""
+
+msgctxt "#30076"
+msgid "Do you want to [COLOR ##COLOR##]merge[/COLOR] TV Shows?"
+msgstr ""
+
+msgctxt "#30077"
+msgid "Do you want to [COLOR ##COLOR##]clean[/COLOR] Video Library?"
+msgstr ""
+
+msgctxt "#30078"
+msgid "Do you want to [COLOR ##COLOR##]add[/COLOR] TV Show with name: [COLOR ##COLOR##]%s[/COLOR]?"
+msgstr ""
+
+msgctxt "#30079"
+msgid "Do you want to [COLOR ##COLOR##]restore all[/COLOR] TV Shows?"
+msgstr ""
+
+msgctxt "#30080"
+msgid "Do you want to [COLOR ##COLOR##]rescann[/COLOR] selected TV Show sources?"
+msgstr ""
+
+msgctxt "#30081"
+msgid "Do you want to [COLOR ##COLOR##]rescann all[/COLOR] sources in [COLOR ##COLOR##]all TV Shows[/COLOR]?"
+msgstr ""
+
+msgctxt "#30082"
+msgid "Do you want to [COLOR ##COLOR##]automatically rename[/COLOR] all sources?"
+msgstr ""
+
+msgctxt "#30083"
+msgid "Addon [COLOR red]locked[/COLOR] until background process running. Unlock forcibly?"
+msgstr ""
+
+msgctxt "#30084"
+msgid "Do you want to [COLOR ##COLOR##]remove[/COLOR] all backups?"
+msgstr ""
+
+msgctxt "#30085"
+msgid "Do you want to restore library from backup ([COLOR ##COLOR##]%s[/COLOR])?"
+msgstr ""
+
+msgctxt "#30086"
+msgid "Do you want to exclude [COLOR red]%s[/COLOR] from updates?"
+msgstr ""
+
+msgctxt "#30090"
+msgid "[COLOR ##COLOR##]Next...[/COLOR]"
+msgstr ""
+
+msgctxt "#30091"
+msgid "[COLOR ##COLOR##]<[/COLOR] Back"
+msgstr ""
+
+msgctxt "#30092"
+msgid "[COLOR ##COLOR##]Ok[/COLOR]"
+msgstr ""
+
+msgctxt "#30096"
+msgid "Help"
+msgstr ""
+
+msgctxt "#30097"
+msgid "Addon settings"
+msgstr ""
+
+msgctxt "#30098"
+msgid "[COLOR ##COLOR##]<[/COLOR] Back"
+msgstr ""
+
+msgctxt "#30099"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Enter the TV Show name"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Enter the number of the season"
+msgstr ""
+
+msgctxt "#30105"
+msgid "- Empty -"
+msgstr ""
+
+msgctxt "#30107"
+msgid "ADD To Lib can't define playback type for this source add-on. Please select it."
+msgstr ""
+
+msgctxt "#30108"
+msgid "Playback type selection"
+msgstr ""
+
+msgctxt "#30109"
+msgid "Autodetect"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Try to detect playback type"
+msgstr ""
+
+msgctxt "#30111"
+msgid "[COLOR red]Detect Time Out:[/COLOR] Try to continue?"
+msgstr ""
+
+msgctxt "#30112"
+msgid "[COLOR ##COLOR##]Classic[/COLOR] playback type was defined. Please run again for start playback."
+msgstr ""
+
+msgctxt "#30113"
+msgid "[COLOR ##COLOR##]ISP[/COLOR] playback type was defined. Playback was started."
+msgstr ""
+
+msgctxt "#30114"
+msgid "[COLOR ##COLOR##]Folder[/COLOR] playback type was defined. Select item for start playback."
+msgstr ""
+
+msgctxt "#30115"
+msgid "Classic"
+msgstr ""
+
+msgctxt "#30116"
+msgid "ISP (Internal Source Player)"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Folder (open folder with playeble item)"
+msgstr ""
+
+msgctxt "#30118"
+msgid "Alternate (CORE dependent)"
+msgstr ""
+
+msgctxt "#30119"
+msgid "[COLOR ##COLOR##]Autodetect[/COLOR]"
+msgstr ""
+
+msgctxt "#30120"
+msgid "[COLOR ##COLOR##]Alternate[/COLOR] playback type was defined. Press OK for start playback."
+msgstr ""
+
+msgctxt "#30121"
+msgid "[COLOR red]Remove[/COLOR]"
+msgstr ""
+
+msgctxt "#30122"
+msgid "%s (%s)**[COLOR ##COLOR##]%s[/COLOR] %.1f**[COLOR ##COLOR##]%s[/COLOR] %s**[COLOR ##COLOR##]%s[/COLOR] %s"
+msgstr ""
+
+msgctxt "#30123"
+msgid "Rating:"
+msgstr ""
+
+msgctxt "#30124"
+msgid "Source:"
+msgstr ""
+
+msgctxt "#30125"
+msgid "Playback type:"
+msgstr ""
+
+msgctxt "#30126"
+msgid "Direct link"
+msgstr ""
+
+msgctxt "#30127"
+msgid "ISP-Transition"
+msgstr ""
+
+msgctxt "#30128"
+msgid "[COLOR ##COLOR##]ISP-Transition[/COLOR] playback type was defined. Press OK for start playback."
+msgstr ""
+
+msgctxt "#30129"
+msgid "1. Scan the QR code with your phone or press 'Open'.%s2. Allow access with your login.%s3. The code is picked up by itself - otherwise enter it.%s"
+msgstr ""
+
+msgctxt "#30130"
+msgid "4. Press 'Keyboard' and enter the app code manually.%s5. Press 'OK' to confirm."
+msgstr ""
+
+msgctxt "#30131"
+msgid "Connection was [COLOR green]successfully[/COLOR].%sSynchronization activated. Show addon settings for more options."
+msgstr ""
+
+msgctxt "#30132"
+msgid "Error connecting to Dropbox.%sCheck correctness of entered code."
+msgstr ""
+
+msgctxt "#30133"
+msgid "Dropbox was [COLOR red]disconnected[/COLOR].%sSynchronization disabled. Connect to Dropbox for using it again."
+msgstr ""
+
+msgctxt "#30134"
+msgid "[COLOR red]ENTER CODE[/COLOR]"
+msgstr ""
+
+msgctxt "#30135"
+msgid "Synchronization#Connection to sync ...#Disconnection from sync ...#Determining synchronization mode#Scanning local data#Scanning cloud data#Determining library changes#Sending synchronization signature#Obtaining synchronization signature#Uploading description#Downloading description#Downloading watched statuses#Uploading watched statuses#Copying data#Downloading changes#Uploading changes#Removing of unnecessary data#Uploading data#Downloading data#Applying watched statuses#Getting movies watched statuses#Getting TV Shows watched statuses#Comparing files#Writing the index"
+msgstr ""
+
+msgctxt "#30136"
+msgid "Remote database may be [COLOR red]corrupted[/COLOR] during last synchronization with this device. Sync it can cause [COLOR red]damage[/COLOR] to the local database. It is recommended start [COLOR ##COLOR##]forced uploading[/COLOR] data."
+msgstr ""
+
+msgctxt "#30137"
+msgid "Remote database may be [COLOR red]corrupted[/COLOR]. Sync it can cause [COLOR red]damage[/COLOR] to the local database."
+msgstr ""
+
+msgctxt "#30138"
+msgid "It is recommended to [COLOR ##COLOR##]leave it locked[/COLOR] and run [COLOR ##COLOR##]forced uploading[/COLOR] data after unlocking from the device with most current database. Continue unlocking?"
+msgstr ""
+
+msgctxt "#30139"
+msgid "Start [COLOR ##COLOR##]forced uploading[/COLOR] data?"
+msgstr ""
+
+msgctxt "#30140"
+msgid "[COLOR ##COLOR##]Unlock[/COLOR] synchronization?"
+msgstr ""
+
+msgctxt "#30141"
+msgid "Do you want to [COLOR red]remove[/COLOR] movie?"
+msgstr ""
+
+msgctxt "#30142"
+msgid "Do you want to [COLOR red]remove[/COLOR] TV Show?"
+msgstr ""
+
+msgctxt "#30143"
+msgid "[COLOR ##COLOR##]Cleaning[/COLOR] Video DB"
+msgstr ""
+
+msgctxt "#30144"
+msgid "[COLOR ##COLOR##]Removing[/COLOR] empty foldefs"
+msgstr ""
+
+msgctxt "#30145"
+msgid "Do you want [COLOR ##COLOR##]lock[/COLOR] synchonization?"
+msgstr ""
+
+msgctxt "#30146"
+msgid "[COLOR ##COLOR##]Rename[/COLOR] episode"
+msgstr ""
+
+msgctxt "#30147"
+msgid "[COLOR ##COLOR##]Current[/COLOR] TV Show"
+msgstr ""
+
+msgctxt "#30148"
+msgid "[COLOR ##COLOR##]Exclude[/COLOR] add-on"
+msgstr ""
+
+msgctxt "#30150"
+msgid "[COLOR ##COLOR##]%s[/COLOR]"
+msgstr ""
+
+msgctxt "#30151"
+msgid "Enter TV Show name:"
+msgstr ""
+
+msgctxt "#30152"
+msgid "Choose TV Show name:"
+msgstr ""
+
+msgctxt "#30153"
+msgid "Add TV Show"
+msgstr ""
+
+msgctxt "#30154"
+msgid "Found new episodes"
+msgstr ""
+
+msgctxt "#30155"
+msgid "[COLOR ##COLOR##]Existing[/COLOR] TV Shows"
+msgstr ""
+
+msgctxt "#30156"
+msgid "Checking"
+msgstr ""
+
+msgctxt "#30158"
+msgid "Enter movie name:"
+msgstr ""
+
+msgctxt "#30159"
+msgid "Advanced TV Show adding"
+msgstr ""
+
+msgctxt "#30160"
+msgid "Restoring"
+msgstr ""
+
+msgctxt "#30161"
+msgid "Global cheking"
+msgstr ""
+
+msgctxt "#30164"
+msgid "%s ( %s: %s )"
+msgstr ""
+
+msgctxt "#30165"
+msgid "Enter new episode name:"
+msgstr ""
+
+msgctxt "#30166"
+msgid "Choose color:"
+msgstr ""
+
+msgctxt "#30168"
+msgid "Backuping"
+msgstr ""
+
+msgctxt "#30169"
+msgid "Select backup"
+msgstr ""
+
+msgctxt "#30170"
+msgid "Library restoring"
+msgstr ""
+
+msgctxt "#30171"
+msgid "Removing library"
+msgstr ""
+
+msgctxt "#30172"
+msgid "Unpacking library"
+msgstr ""
+
+msgctxt "#30173"
+msgid "Checking backup file"
+msgstr ""
+
+msgctxt "#30174"
+msgid "Date: %s.%s.%s  *  Time: %s:%s:%s  *  Records: %s"
+msgstr ""
+
+msgctxt "#30175"
+msgid "Transfer backup"
+msgstr ""
+
+msgctxt "#30176"
+msgid "Transfer library"
+msgstr ""
+
+msgctxt "#30177"
+msgid "Removing temporary files"
+msgstr ""
+
+msgctxt "#30178"
+msgid "Packing library"
+msgstr ""
+
+msgctxt "#30179"
+msgid "Removing old backups"
+msgstr ""
+
+msgctxt "#30180"
+msgid "Clearing"
+msgstr ""
+
+msgctxt "#30181"
+msgid "Cleaning erroneous data"
+msgstr ""
+
+msgctxt "#30182"
+msgid "[B]ADD TO [COLOR ##COLOR##]LIBRARY[/COLOR] (ADD TO LIB)  Addon Help:[/B]"
+msgstr ""
+
+msgctxt "#30183"
+msgid "Main menue"
+msgstr ""
+
+msgctxt "#30184"
+msgid "Choose skin:"
+msgstr ""
+
+msgctxt "#30185"
+msgid "Select episodes for adding"
+msgstr ""
+
+msgctxt "#30186"
+msgid "[COLOR ##COLOR##]Automatic[/COLOR] mode"
+msgstr ""
+
+msgctxt "#30189"
+msgid "[COLOR ##COLOR##]Unlock[/COLOR] synchonization"
+msgstr ""
+
+msgctxt "#30190"
+msgid "[COLOR ##COLOR##]Send[/COLOR] changes"
+msgstr ""
+
+msgctxt "#30191"
+msgid "[B]DROPBOX[/B] connection"
+msgstr ""
+
+msgctxt "#30192"
+msgid "Ok"
+msgstr ""
+
+msgctxt "#30193"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "#30195"
+msgid "Keyboard"
+msgstr ""
+
+msgctxt "#30197"
+msgid "Open"
+msgstr ""
+
+msgctxt "#30198"
+msgid "[COLOR ##COLOR##]Video[/COLOR] database"
+msgstr ""
+
+msgctxt "#30199"
+msgid "[COLOR ##COLOR##]Watched[/COLOR] statuses"
+msgstr ""
+
+msgctxt "#30200"
+msgid "[COLOR ##COLOR##]Lock[/COLOR] synchonization"
+msgstr ""
+
+msgctxt "#30201"
+msgid "[COLOR red]Item is not a file[/COLOR]"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Entered incorrect data."
+msgstr ""
+
+msgctxt "#30203"
+msgid "No items to add"
+msgstr ""
+
+msgctxt "#30204"
+msgid "[COLOR red]The process was interrupted![/COLOR]"
+msgstr ""
+
+msgctxt "#30205"
+msgid "Need at least 2 to [COLOR ##COLOR##]merge[/COLOR]"
+msgstr ""
+
+msgctxt "#30206"
+msgid "[COLOR red]Cannot open[/COLOR] the target link "
+msgstr ""
+
+msgctxt "#30207"
+msgid "It is impossible to determine [COLOR ##COLOR##]season[/COLOR] and [COLOR ##COLOR##]name[/COLOR] of the TV Show."
+msgstr ""
+
+msgctxt "#30208"
+msgid "Please enter it manually"
+msgstr ""
+
+msgctxt "#30209"
+msgid "[COLOR red]Can't define[/COLOR] episode data"
+msgstr ""
+
+msgctxt "#30210"
+msgid "[COLOR red]Decrease in number of episodes in source[/COLOR]"
+msgstr ""
+
+msgctxt "#30211"
+msgid "[COLOR red]Perhaps source is corrupted:[/COLOR] %s[COLOR ##COLOR##]%s[/COLOR]"
+msgstr ""
+
+msgctxt "#30212"
+msgid "[COLOR red]Library is not available.[/COLOR] Verify correct path"
+msgstr ""
+
+msgctxt "#30213"
+msgid "[COLOR red]Library is not available[/COLOR]"
+msgstr ""
+
+msgctxt "#30214"
+msgid "[COLOR red]Locked.[/COLOR] Background process running"
+msgstr ""
+
+msgctxt "#30215"
+msgid "[COLOR ##COLOR##]ATTENTION.[/COLOR] Selected TV Show is in another library"
+msgstr ""
+
+msgctxt "#30216"
+msgid "[COLOR red]Backup corrupted.[/COLOR] Restore impossible"
+msgstr ""
+
+msgctxt "#30217"
+msgid "[COLOR red]Backup path is not available.[/COLOR] Verify correct path"
+msgstr ""
+
+msgctxt "#30218"
+msgid "[COLOR red]Backup path is not available[/COLOR]"
+msgstr ""
+
+msgctxt "#30219"
+msgid "[COLOR red]Incorect[/COLOR] playback type. Source: %s"
+msgstr ""
+
+msgctxt "#30220"
+msgid "[COLOR red]Can't connect[/COLOR] to sync"
+msgstr ""
+
+msgctxt "#30221"
+msgid "[COLOR red]Running synchronization process was detected.[/COLOR] %sIn the event of an error run unlock operation."
+msgstr ""
+
+msgctxt "#30222"
+msgid "[COLOR red]Sync operation error.[/COLOR]%sSee Kodi.log for details."
+msgstr ""
+
+msgctxt "#30301"
+msgid "Process completed [COLOR ##COLOR##]successfully[/COLOR]"
+msgstr ""
+
+msgctxt "#30302"
+msgid "Movie added"
+msgstr ""
+
+msgctxt "#30303"
+msgid "Episodes added"
+msgstr ""
+
+msgctxt "#30304"
+msgid "Episodes updated"
+msgstr ""
+
+msgctxt "#30305"
+msgid "Episodes rescanned"
+msgstr ""
+
+msgctxt "#30306"
+msgid "Restored"
+msgstr ""
+
+msgctxt "#30307"
+msgid "Source [COLOR red]removed[/COLOR]"
+msgstr ""
+
+msgctxt "#30308"
+msgid "%s was removed from the library"
+msgstr ""
+
+msgctxt "#30309"
+msgid "No new episodes"
+msgstr ""
+
+msgctxt "#30310"
+msgid "Name is changed"
+msgstr ""
+
+msgctxt "#30311"
+msgid "Source name is changed"
+msgstr ""
+
+msgctxt "#30312"
+msgid "TV Shows merged"
+msgstr ""
+
+msgctxt "#30313"
+msgid "Seasons source added"
+msgstr ""
+
+msgctxt "#30314"
+msgid "Seasons source updated"
+msgstr ""
+
+msgctxt "#30315"
+msgid "Source updateble status changed"
+msgstr ""
+
+msgctxt "#30317"
+msgid "TV Shows [COLOR ##COLOR##]re-indexed[/COLOR]"
+msgstr ""
+
+msgctxt "#30318"
+msgid "TV Shows [COLOR ##COLOR##]restored[/COLOR]"
+msgstr ""
+
+msgctxt "#30319"
+msgid "Episode name [COLOR ##COLOR##]changed[/COLOR]"
+msgstr ""
+
+msgctxt "#30320"
+msgid "Detected [COLOR ##COLOR##]new seasons[/COLOR]"
+msgstr ""
+
+msgctxt "#30321"
+msgid "TV Show sources [COLOR ##COLOR##]rescanned[/COLOR]"
+msgstr ""
+
+msgctxt "#30322"
+msgid "All sources in all TV Shows [COLOR ##COLOR##]rescanned[/COLOR]"
+msgstr ""
+
+msgctxt "#30323"
+msgid "All sources [COLOR ##COLOR##]renamed[/COLOR]"
+msgstr ""
+
+msgctxt "#30324"
+msgid "Backup [COLOR ##COLOR##]created[/COLOR]"
+msgstr ""
+
+msgctxt "#30325"
+msgid "All backups [COLOR red]removed[/COLOR]"
+msgstr ""
+
+msgctxt "#30326"
+msgid "Library [COLOR ##COLOR##]restored[/COLOR]"
+msgstr ""
+
+msgctxt "#30327"
+msgid "Backups [COLOR ##COLOR##]do not exist[/COLOR]"
+msgstr ""
+
+msgctxt "#30328"
+msgid "Video database [COLOR ##COLOR##]is actual[/COLOR]"
+msgstr ""
+
+msgctxt "#30329"
+msgid "Video database was [COLOR ##COLOR##]downloaded[/COLOR]"
+msgstr ""
+
+msgctxt "#30330"
+msgid "Video database was [COLOR ##COLOR##]uploaded[/COLOR]"
+msgstr ""
+
+msgctxt "#30331"
+msgid "Watched statuses [COLOR ##COLOR##]is actual[/COLOR]"
+msgstr ""
+
+msgctxt "#30332"
+msgid "Watched statuses was [COLOR ##COLOR##]downloaded[/COLOR]"
+msgstr ""
+
+msgctxt "#30333"
+msgid "Watched statuses was [COLOR ##COLOR##]uploaded[/COLOR]"
+msgstr ""
+
+msgctxt "#30334"
+msgid "Synchronization was [COLOR ##COLOR##]unlocked[/COLOR]"
+msgstr ""
+
+msgctxt "#30335"
+msgid "%s was [COLOR ##COLOR##]removed[/COLOR]"
+msgstr ""
+
+msgctxt "#30336"
+msgid "Synchronization was [COLOR ##COLOR##]locked[/COLOR]"
+msgstr ""
+
+msgctxt "#30337"
+msgid "Episode [COLOR red]removed[/COLOR]"
+msgstr ""
+
+msgctxt "#30338"
+msgid "Add-on was [COLOR red]excluded[/COLOR] from updates"
+msgstr ""
+
+msgctxt "#30401"
+msgid "Colorize menue and messages"
+msgstr ""
+
+msgctxt "#30403"
+msgid "Add Update and Clean video library items to main menue"
+msgstr ""
+
+msgctxt "#30404"
+msgid "Movies folder name"
+msgstr ""
+
+msgctxt "#30405"
+msgid "TV Shows folder name"
+msgstr ""
+
+msgctxt "#30406"
+msgid "Background progress mode"
+msgstr ""
+
+msgctxt "#30407"
+msgid "Number of main menue items on page"
+msgstr ""
+
+msgctxt "#30408"
+msgid "Page main menu contains the items Settings and Help"
+msgstr ""
+
+msgctxt "#30409"
+msgid "Waiting time for opening link"
+msgstr ""
+
+msgctxt "#30410"
+msgid "Callable URL in .strm"
+msgstr ""
+
+msgctxt "#30411"
+msgid "To contol playback"
+msgstr ""
+
+msgctxt "#30412"
+msgid "Update information about the position (sec.)"
+msgstr ""
+
+msgctxt "#30413"
+msgid "Do not change information about the position within (sec.)"
+msgstr ""
+
+msgctxt "#30414"
+msgid "The percentage of watched status definition"
+msgstr ""
+
+msgctxt "#30415"
+msgid "Automatically resume from the last position at the start of playback"
+msgstr ""
+
+msgctxt "#30416"
+msgid "Show 'Resume from' plugin dialog (does not replace the standard dialog)"
+msgstr ""
+
+msgctxt "#30417"
+msgid "Change watched status by the percentage of playback progress"
+msgstr ""
+
+msgctxt "#30418"
+msgid "Wait before resume (sec.)"
+msgstr ""
+
+msgctxt "#30419"
+msgid "Determine the file according extension in header"
+msgstr ""
+
+msgctxt "#30420"
+msgid "Add-on library path"
+msgstr ""
+
+msgctxt "#30422"
+msgid ">  Set add-on library path as default"
+msgstr ""
+
+msgctxt "#30423"
+msgid ">  Update video library"
+msgstr ""
+
+msgctxt "#30424"
+msgid ">  Clean video library"
+msgstr ""
+
+msgctxt "#30425"
+msgid "Playback type as default"
+msgstr ""
+
+msgctxt "#30426"
+msgid "Silent method to update sources"
+msgstr ""
+
+msgctxt "#30427"
+msgid "Automatically update TV Show sources when check launched"
+msgstr ""
+
+msgctxt "#30428"
+msgid "Automatically update all TV Shows when global check launched"
+msgstr ""
+
+msgctxt "#30429"
+msgid "Not report about new seasons during background scanning"
+msgstr ""
+
+msgctxt "#30430"
+msgid "Don't show progress during background scanning"
+msgstr ""
+
+msgctxt "#30431"
+msgid "Automatically background scanning"
+msgstr ""
+
+msgctxt "#30432"
+msgid "Background scanning period (min.)"
+msgstr ""
+
+msgctxt "#30433"
+msgid "Background scanning on startup"
+msgstr ""
+
+msgctxt "#30434"
+msgid ">  Rename folders now"
+msgstr ""
+
+msgctxt "#30435"
+msgid ">  Change menue color"
+msgstr ""
+
+msgctxt "#30436"
+msgid ">  Automatically rename all sources"
+msgstr ""
+
+msgctxt "#30437"
+msgid "Hide forced adding during background scanning"
+msgstr ""
+
+msgctxt "#30438"
+msgid ">  Library backup"
+msgstr ""
+
+msgctxt "#30439"
+msgid "Library backup path"
+msgstr ""
+
+msgctxt "#30440"
+msgid "Remove old backups"
+msgstr ""
+
+msgctxt "#30441"
+msgid "Number of stored backups"
+msgstr ""
+
+msgctxt "#30442"
+msgid "Automatically backup"
+msgstr ""
+
+msgctxt "#30443"
+msgid "Backup on startup"
+msgstr ""
+
+msgctxt "#30444"
+msgid "Automatically backup period (min.)"
+msgstr ""
+
+msgctxt "#30445"
+msgid ">  Remove all backups"
+msgstr ""
+
+msgctxt "#30446"
+msgid ">  Restore backup"
+msgstr ""
+
+msgctxt "#30447"
+msgid ">  Set backup path as default"
+msgstr ""
+
+msgctxt "#30448"
+msgid "Don't show progress during automatically backup"
+msgstr ""
+
+msgctxt "#30449"
+msgid "Use skins"
+msgstr ""
+
+msgctxt "#30450"
+msgid "Dim background"
+msgstr ""
+
+msgctxt "#30451"
+msgid "Current skin"
+msgstr ""
+
+msgctxt "#30452"
+msgid "> Change skin"
+msgstr ""
+
+msgctxt "#30453"
+msgid "Current color"
+msgstr ""
+
+msgctxt "#30454"
+msgid "Force dialogs closing"
+msgstr ""
+
+msgctxt "#30455"
+msgid "Player CORE"
+msgstr ""
+
+msgctxt "#30456"
+msgid "Player CORE custom value"
+msgstr ""
+
+msgctxt "#30457"
+msgid "Wait timeout of playback (sec.)"
+msgstr ""
+
+msgctxt "#30458"
+msgid "Use NowPlaing notification"
+msgstr ""
+
+msgctxt "#30459"
+msgid "NowPlaing notification time (sec.)"
+msgstr ""
+
+msgctxt "#30460"
+msgid "Fast backup"
+msgstr ""
+
+msgctxt "#30461"
+msgid "Keep other files when restoring"
+msgstr ""
+
+msgctxt "#30462"
+msgid ">  Connect sync"
+msgstr ""
+
+msgctxt "#30463"
+msgid ">  Disconnect sync"
+msgstr ""
+
+msgctxt "#30464"
+msgid "Use synchronization after library changes"
+msgstr ""
+
+msgctxt "#30465"
+msgid "Synchronization on startup"
+msgstr ""
+
+msgctxt "#30466"
+msgid "Automatically synchronization"
+msgstr ""
+
+msgctxt "#30467"
+msgid "Automatically synchronization period (min.)"
+msgstr ""
+
+msgctxt "#30468"
+msgid "Interval between sync requests (sec.)"
+msgstr ""
+
+msgctxt "#30469"
+msgid "Count of sync request attempts"
+msgstr ""
+
+msgctxt "#30470"
+msgid "Watched stateses synchronization after playback"
+msgstr ""
+
+msgctxt "#30472"
+msgid "Sync watched statuses with the library"
+msgstr ""
+
+msgctxt "#30474"
+msgid "Interval between JSON requests (mili sec.)"
+msgstr ""
+
+msgctxt "#30475"
+msgid "Launch addon from memory  (not standalone process)"
+msgstr ""
+
+msgctxt "#30476"
+msgid ">  Stop main service"
+msgstr ""
+
+msgctxt "#30477"
+msgid ">  Start main service"
+msgstr ""
+
+msgctxt "#30478"
+msgid "Main service status:"
+msgstr ""
+
+msgctxt "#30479"
+msgid "Running"
+msgstr ""
+
+msgctxt "#30480"
+msgid "Stopped"
+msgstr ""
+
+msgctxt "#30481"
+msgid "Allow services"
+msgstr ""
+
+msgctxt "#30950"
+msgid "General"
+msgstr ""
+
+msgctxt "#30951"
+msgid "Main menue"
+msgstr ""
+
+msgctxt "#30952"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30953"
+msgid "Library"
+msgstr ""
+
+msgctxt "#30954"
+msgid "Update"
+msgstr ""
+
+msgctxt "#30955"
+msgid "Backup"
+msgstr ""
+
+msgctxt "#30956"
+msgid "Sync"
+msgstr ""
+
+msgctxt "#30957"
+msgid "Services"
+msgstr ""
+
+msgctxt "#30958"
+msgid "App key"
+msgstr ""
+
+msgctxt "#30960"
+msgid "Access token present"
+msgstr ""
+
+msgctxt "#30961"
+msgid "Service running"
+msgstr ""
+
+msgctxt "#30223"
+msgid "1. Scan the QR code with your phone or press 'Open' on a desktop Kodi.%s2. Enter the code shown below on the opened page.%s3. Go back to Kodi and wait for the connection."
+msgstr ""
+
+msgctxt "#30224"
+msgid "Google Drive connection was successfully established.%sYou can now use the sync."
+msgstr ""
+
+msgctxt "#30225"
+msgid "Error connecting to Google Drive.%sCheck your internet connection and try again."
+msgstr ""
+
+msgctxt "#30226"
+msgid "Google Drive Connection"
+msgstr ""
+
+msgctxt "#30228"
+msgid "Waiting for authorization. Enter the code %s on the Google page. The code expires in %d minutes. Cancel to abort."
+msgstr ""
+
+msgctxt "#30227"
+msgid "Google Drive was disconnected.%sThe sync is now disabled."
+msgstr ""
+
+msgctxt "#30962"
+msgid "Sync provider"
+msgstr ""
+
+msgctxt "#30963"
+msgid "Google Drive"
+msgstr ""
+
+msgctxt "#30964"
+msgid "Dropbox"
+msgstr ""
+
+msgctxt "#30965"
+msgid "Google client ID"
+msgstr ""
+
+msgctxt "#30966"
+msgid "Google client secret"
+msgstr ""
+
+msgctxt "#30967"
+msgid "Relay host (empty = auto)"
+msgstr ""
+
+msgctxt "#30229"
+msgid "How to connect?"
+msgstr ""
+
+msgctxt "#30230"
+msgid "Phone (same Wi-Fi)"
+msgstr ""
+
+msgctxt "#30231"
+msgid "Manual entry"
+msgstr ""
+
+msgctxt "#30232"
+msgid "Merge aborted, nothing applied"
+msgstr ""
+
+msgctxt "#30339"
+msgid "Sync merged (upload + download)"
+msgstr ""
+
+msgctxt "#30968"
+msgid "Sync conflict: %s"
+msgstr ""
+
+msgctxt "#30969"
+msgid "Keep local"
+msgstr ""
+
+msgctxt "#30970"
+msgid "Keep cloud"
+msgstr ""
+
+msgctxt "#30971"
+msgid "Skip all"
+msgstr ""
+
+msgctxt "#30972"
+msgid "Predefined"
+msgstr ""
+
+msgctxt "#30973"
+msgid "Classic only"
+msgstr ""
+
+msgctxt "#30974"
+msgid "Alternate only (CORE dependent)"
+msgstr ""
+
+msgctxt "#30975"
+msgid "Main service started"
+msgstr ""
+
+msgctxt "#30976"
+msgid "Main service stopped"
+msgstr ""
+
+msgctxt "#30977"
+msgid "Emergency exit was detected. Background process %s will be skipped"
+msgstr ""
+
+msgctxt "#30978"
+msgid "Background process ERROR"
+msgstr ""
+
+msgctxt "#30979"
+msgid "Backup creating started ..."
+msgstr ""
+
+msgctxt "#30980"
+msgid "Background scanning started ..."
+msgstr ""
+
+msgctxt "#30981"
+msgid "Synchronization started ..."
+msgstr ""
+
+msgctxt "#30983"
+msgid "Service disabled by setting (usesrv=false)"
+msgstr ""
+
+msgctxt "#30984"
+msgid ">  Apply watch marks"
+msgstr ""
+
+msgctxt "#30985"
+msgid "Apply the watch marks of this backup to the library ([COLOR ##COLOR##]%s[/COLOR])?"
+msgstr ""
+
+msgctxt "#30986"
+msgid "Watch marks [COLOR ##COLOR##]applied[/COLOR]: %s"
+msgstr ""
+
+msgctxt "#30987"
+msgid "This backup carries no watch marks"
+msgstr ""
+
+msgctxt "#30988"
+msgid "Restore the add-on settings from this backup? Kodi has to be restarted."
+msgstr ""
+
+msgctxt "#30989"
+msgid "Settings [COLOR ##COLOR##]restored[/COLOR]. Restart Kodi to apply them."
+msgstr ""
+
+msgctxt "#30990"
+msgid "This backup carries no add-on settings"
+msgstr ""
+
+msgctxt "#30991"
+msgid "Added to the queue: it will be applied when the library is free"
+msgstr ""
+
+msgctxt "#30992"
+msgid "Queued additions applied: %s"
+msgstr ""
+
+msgctxt "#30993"
+msgid "Queued additions failed: %s"
+msgstr ""
+
+msgctxt "#30994"
+msgid "Applying queued additions ..."
+msgstr ""
+
+msgctxt "#30233"
+msgid "Publish the index from this box"
+msgstr ""
+
+msgctxt "#30236"
+msgid "During the update check these sources did not answer:"
+msgstr ""
+
+msgctxt "#30237"
+msgid "Nothing was changed - the next check asks again."
+msgstr ""
+
+msgctxt "#30238"
+msgid "(the link may be outdated)"
+msgstr ""
+
+msgctxt "#31000"
+msgid "Show the progress of background operations."
+msgstr ""
+
+msgctxt "#31001"
+msgid "Write the add-on call into .strm instead of the provider link."
+msgstr ""
+
+msgctxt "#31002"
+msgid "Detect the video file by the extension in the response header."
+msgstr ""
+
+msgctxt "#31003"
+msgid "How many seconds to wait for a link to open before calling it dead."
+msgstr ""
+
+msgctxt "#31004"
+msgid "Update the Kodi video library."
+msgstr ""
+
+msgctxt "#31005"
+msgid "Clean the Kodi video library: drop entries whose files are gone."
+msgstr ""
+
+msgctxt "#31006"
+msgid "Use the add-on own dialogs instead of the standard ones."
+msgstr ""
+
+msgctxt "#31007"
+msgid "Dim the background behind the add-on dialogs."
+msgstr ""
+
+msgctxt "#31008"
+msgid "Skin of the add-on dialogs."
+msgstr ""
+
+msgctxt "#31009"
+msgid "Choose the dialog skin."
+msgstr ""
+
+msgctxt "#31010"
+msgid "Colour menu items and messages with the chosen colour."
+msgstr ""
+
+msgctxt "#31011"
+msgid "Colour of menu items and messages, a Kodi colour name."
+msgstr ""
+
+msgctxt "#31012"
+msgid "Choose the menu colour."
+msgstr ""
+
+msgctxt "#31013"
+msgid "Add Update and Clean library to the context menu."
+msgstr ""
+
+msgctxt "#31014"
+msgid "How many add-on menu items to show per page."
+msgstr ""
+
+msgctxt "#31015"
+msgid "Menu page that holds Settings and Help."
+msgstr ""
+
+msgctxt "#31016"
+msgid "Library root; the add-on profile by default."
+msgstr ""
+
+msgctxt "#31017"
+msgid "Reset the library path to the default."
+msgstr ""
+
+msgctxt "#31018"
+msgid "Name of the movies folder inside the library."
+msgstr ""
+
+msgctxt "#31019"
+msgid "Name of the TV shows folder inside the library."
+msgstr ""
+
+msgctxt "#31020"
+msgid "Rename the library folders now, moving their content."
+msgstr ""
+
+msgctxt "#31021"
+msgid "Rename every source to the name pattern."
+msgstr ""
+
+msgctxt "#31022"
+msgid "Follow the player: position, stop, next episode."
+msgstr ""
+
+msgctxt "#31023"
+msgid "How a stream is started: add-on choice, standard or custom."
+msgstr ""
+
+msgctxt "#31024"
+msgid "Show the Now playing window."
+msgstr ""
+
+msgctxt "#31025"
+msgid "How many seconds to keep the Now playing window."
+msgstr ""
+
+msgctxt "#31026"
+msgid "How long to wait for playback to start before calling the source dead."
+msgstr ""
+
+msgctxt "#31027"
+msgid "How often to save the playback position, in seconds."
+msgstr ""
+
+msgctxt "#31028"
+msgid "Do not save the position for the first seconds: the player has no duration yet."
+msgstr ""
+
+msgctxt "#31029"
+msgid "Pause before seeking to the saved position, in seconds."
+msgstr ""
+
+msgctxt "#31030"
+msgid "Resume from the last position without asking."
+msgstr ""
+
+msgctxt "#31031"
+msgid "Show the add-on own Resume from dialog."
+msgstr ""
+
+msgctxt "#31032"
+msgid "Mark as watched by the watched percentage."
+msgstr ""
+
+msgctxt "#31033"
+msgid "Percentage after which an episode counts as watched."
+msgstr ""
+
+msgctxt "#31037"
+msgid "Read the source over JSON-RPC without opening it on screen."
+msgstr ""
+
+msgctxt "#31038"
+msgid "Refresh the source while checking for new episodes."
+msgstr ""
+
+msgctxt "#31039"
+msgid "On a global check refresh every show, not only the marked ones."
+msgstr ""
+
+msgctxt "#31040"
+msgid "Start a background scan when the service starts."
+msgstr ""
+
+msgctxt "#31041"
+msgid "Allow the timer-driven background scan."
+msgstr ""
+
+msgctxt "#31042"
+msgid "Period of the automatic background scan, in minutes."
+msgstr ""
+
+msgctxt "#31043"
+msgid "Do not show the new seasons dialog during the automatic scan."
+msgstr ""
+
+msgctxt "#31044"
+msgid "Do not show the forced add dialog during the automatic scan."
+msgstr ""
+
+msgctxt "#31045"
+msgid "Hide the progress of the automatic scan."
+msgstr ""
+
+msgctxt "#31046"
+msgid "Create a backup of the library."
+msgstr ""
+
+msgctxt "#31047"
+msgid "Restore the library from a backup."
+msgstr ""
+
+msgctxt "#31048"
+msgid "Fast backup: library files only, nothing extra."
+msgstr ""
+
+msgctxt "#31049"
+msgid "Keep files that the archive does not hold when restoring."
+msgstr ""
+
+msgctxt "#31050"
+msgid "Where backups are written; the add-on profile by default."
+msgstr ""
+
+msgctxt "#31051"
+msgid "Reset the backup path to the default."
+msgstr ""
+
+msgctxt "#31052"
+msgid "Delete old backups."
+msgstr ""
+
+msgctxt "#31053"
+msgid "How many backups to keep."
+msgstr ""
+
+msgctxt "#31054"
+msgid "Delete every backup."
+msgstr ""
+
+msgctxt "#31055"
+msgid "Make a backup when the service starts."
+msgstr ""
+
+msgctxt "#31056"
+msgid "Allow automatic backups."
+msgstr ""
+
+msgctxt "#31057"
+msgid "Period of the automatic backup, in minutes."
+msgstr ""
+
+msgctxt "#31058"
+msgid "Hide the progress of the automatic backup."
+msgstr ""
+
+msgctxt "#31059"
+msgid "0 - Google Drive, 1 - Dropbox."
+msgstr ""
+
+msgctxt "#31060"
+msgid "Service flag: the access token was received."
+msgstr ""
+
+msgctxt "#31061"
+msgid "Your own Dropbox app key; empty - built-in."
+msgstr ""
+
+msgctxt "#31062"
+msgid "Your own Google OAuth client id; empty - built-in."
+msgstr ""
+
+msgctxt "#31063"
+msgid "Google OAuth secret. Do not publish or copy into reports."
+msgstr ""
+
+msgctxt "#31064"
+msgid "Relay host for browserless sign-in; empty - automatic."
+msgstr ""
+
+msgctxt "#31065"
+msgid "Connect sync: choose a provider and sign in."
+msgstr ""
+
+msgctxt "#31066"
+msgid "Disconnect sync and delete the provider token."
+msgstr ""
+
+msgctxt "#31067"
+msgid "Run the library sync from the add-on actions."
+msgstr ""
+
+msgctxt "#31068"
+msgid "Library sync when the service starts."
+msgstr ""
+
+msgctxt "#31069"
+msgid "Timer-driven library sync."
+msgstr ""
+
+msgctxt "#31070"
+msgid "Period of the automatic library sync, in minutes."
+msgstr ""
+
+msgctxt "#31071"
+msgid "Send the watch statuses after playback."
+msgstr ""
+
+msgctxt "#31073"
+msgid "The watched statuses travel in the same run as the library."
+msgstr ""
+
+msgctxt "#31075"
+msgid "Pause between sync requests, in seconds."
+msgstr ""
+
+msgctxt "#31076"
+msgid "How many sync requests in a row are allowed."
+msgstr ""
+
+msgctxt "#31077"
+msgid "Pause between JSON-RPC requests, in hundredths of a second: 5 = 0.05 s."
+msgstr ""
+
+msgctxt "#31078"
+msgid "Service flag: the main service is running."
+msgstr ""
+
+msgctxt "#31079"
+msgid "Service status line."
+msgstr ""
+
+msgctxt "#31080"
+msgid "Allow the services: backups, sync, auto update, LFM."
+msgstr ""
+
+msgctxt "#31081"
+msgid "Launch from memory: reuse the saved item list instead of rebuilding it."
+msgstr ""
+
+msgctxt "#31082"
+msgid "Stop the main service."
+msgstr ""
+
+msgctxt "#31083"
+msgid "Start the main service."
+msgstr ""
+
+msgctxt "#31084"
+msgid "Write the watch marks of a backup into the library (what is already watched is kept)."
+msgstr ""
